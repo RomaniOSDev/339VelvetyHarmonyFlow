@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -16,6 +16,9 @@
 		7A1A98396545CEF210817103 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B5E256592CA762C8D5BC1A0D /* Main.storyboard */; };
 		7CC92C4FCB480500B1C9EA35 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E7D1CD41D876210B76E9CFE /* SceneDelegate.swift */; };
 		7FACB908B03303A56ABCD7D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E54C11323ECF23378BC39D6B /* Assets.xcassets */; };
+		891761C230B8BF620088DB2A /* AdjustSdk in Frameworks */ = {isa = PBXBuildFile; productRef = 891761C130B8BF620088DB2A /* AdjustSdk */; };
+		89ACD49C30C71783004ED7F4 /* PushManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89ACD49B30C71783004ED7F4 /* PushManager.swift */; };
+		89ACD4A830C718B2004ED7F4 /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 89ACD4A130C718B2004ED7F4 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		D5CCC2ACD1B47923BC01CEAF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DE9C5092E9F2A686FE6E7A6B /* LaunchScreen.storyboard */; };
 		D8E54442CD4772A164F35C39 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F056D793026D444607A9E6 /* Models.swift */; };
 		E02FDC61F09C2FEF7A251F6B /* CaptionStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2118E1F93B5FCD22EFB3F6E2 /* CaptionStage.swift */; };
@@ -25,6 +28,30 @@
 		FB3CB48BEE691A62988BFA9D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DF6380B5B0D59270886C650F /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		89ACD4A630C718B2004ED7F4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AEEEA30573BA0324D18AA011 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89ACD4A030C718B2004ED7F4;
+			remoteInfo = NotificationService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		89ACD4AD30C718B2004ED7F4 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				89ACD4A830C718B2004ED7F4 /* NotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		10C7AD6FD36E6D4549D32F2C /* Pods-VelvetyHarmonyFlow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VelvetyHarmonyFlow.release.xcconfig"; path = "Target Support Files/Pods-VelvetyHarmonyFlow/Pods-VelvetyHarmonyFlow.release.xcconfig"; sourceTree = "<group>"; };
 		1E18C18DBF916B2FE8720DCE /* Pods-VelvetyHarmonyFlow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VelvetyHarmonyFlow.debug.xcconfig"; path = "Target Support Files/Pods-VelvetyHarmonyFlow/Pods-VelvetyHarmonyFlow.debug.xcconfig"; sourceTree = "<group>"; };
@@ -33,6 +60,9 @@
 		5511BA5300556B11F5B1A05B /* VelvetyHarmonyFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VelvetyHarmonyFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E7D1CD41D876210B76E9CFE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		7BDC282FE339A390A62A741A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		891761BC30B8BF300088DB2A /* VelvetyHarmonyFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VelvetyHarmonyFlow.entitlements; sourceTree = "<group>"; };
+		89ACD49B30C71783004ED7F4 /* PushManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManager.swift; sourceTree = "<group>"; };
+		89ACD4A130C718B2004ED7F4 /* NotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		953EBA90C1F745F868C53B19 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		9F4321EA40CDFA2214A73691 /* GalleryStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryStage.swift; sourceTree = "<group>"; };
 		A37379E0CFAC0E2906E0722C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -49,8 +79,30 @@
 		EF57B2806164187290D2FF14 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		89ACD4A930C718B2004ED7F4 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 89ACD4A030C718B2004ED7F4 /* NotificationService */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		89ACD4A230C718B2004ED7F4 /* NotificationService */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (89ACD4A930C718B2004ED7F4 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = NotificationService; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		44F8AC13ED9951B9B9A14B71 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				891761C230B8BF620088DB2A /* AdjustSdk in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89ACD49E30C718B2004ED7F4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -76,6 +128,7 @@
 				DE9C5092E9F2A686FE6E7A6B /* LaunchScreen.storyboard */,
 				B5E256592CA762C8D5BC1A0D /* Main.storyboard */,
 				5E7D1CD41D876210B76E9CFE /* SceneDelegate.swift */,
+				89ACD49B30C71783004ED7F4 /* PushManager.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -84,6 +137,7 @@
 			isa = PBXGroup;
 			children = (
 				864548FB148341814F49DA7B /* VelvetyHarmonyFlow */,
+				89ACD4A230C718B2004ED7F4 /* NotificationService */,
 				9D226D8648A257DA2A6063C5 /* Products */,
 				CD4698411172F33562264320 /* Pods */,
 				C3B887BD18C048F5D8FACC2D /* Frameworks */,
@@ -101,6 +155,7 @@
 		864548FB148341814F49DA7B /* VelvetyHarmonyFlow */ = {
 			isa = PBXGroup;
 			children = (
+				891761BC30B8BF300088DB2A /* VelvetyHarmonyFlow.entitlements */,
 				4C848F0507294A8CF0A9876A /* App */,
 				231DF99161F6282457B631F2 /* Models */,
 				7169F7710634B7F7ADD96546 /* Navigation */,
@@ -116,6 +171,7 @@
 			isa = PBXGroup;
 			children = (
 				5511BA5300556B11F5B1A05B /* VelvetyHarmonyFlow.app */,
+				89ACD4A130C718B2004ED7F4 /* NotificationService.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -186,15 +242,42 @@
 				F13E8F62DFF3403AE4BAD0CB /* Sources */,
 				44F8AC13ED9951B9B9A14B71 /* Frameworks */,
 				CD7DCD14E6C0C693E4A91C79 /* Resources */,
+				89ACD4AD30C718B2004ED7F4 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89ACD4A730C718B2004ED7F4 /* PBXTargetDependency */,
+			);
+			name = VelvetyHarmonyFlow;
+			packageProductDependencies = (
+				891761C130B8BF620088DB2A /* AdjustSdk */,
+			);
+			productName = VelvetyHarmonyFlow;
+			productReference = 5511BA5300556B11F5B1A05B /* VelvetyHarmonyFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		89ACD4A030C718B2004ED7F4 /* NotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89ACD4AA30C718B2004ED7F4 /* Build configuration list for PBXNativeTarget "NotificationService" */;
+			buildPhases = (
+				89ACD49D30C718B2004ED7F4 /* Sources */,
+				89ACD49E30C718B2004ED7F4 /* Frameworks */,
+				89ACD49F30C718B2004ED7F4 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = VelvetyHarmonyFlow;
-			productName = VelvetyHarmonyFlow;
-			productReference = 5511BA5300556B11F5B1A05B /* VelvetyHarmonyFlow.app */;
-			productType = "com.apple.product-type.application";
+			fileSystemSynchronizedGroups = (
+				89ACD4A230C718B2004ED7F4 /* NotificationService */,
+			);
+			name = NotificationService;
+			packageProductDependencies = (
+			);
+			productName = NotificationService;
+			productReference = 89ACD4A130C718B2004ED7F4 /* NotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -203,11 +286,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
+				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					86FA8DB46339DB1224F8F7E3 = {
 						CreatedOnToolsVersion = 15.0;
+					};
+					89ACD4A030C718B2004ED7F4 = {
+						CreatedOnToolsVersion = 27.2;
 					};
 				};
 			};
@@ -220,16 +306,27 @@
 				Base,
 			);
 			mainGroup = 641DB78C0718B26019B908BB;
+			packageReferences = (
+				891761C030B8BF620088DB2A /* XCRemoteSwiftPackageReference "ios_sdk" */,
+			);
 			productRefGroup = 9D226D8648A257DA2A6063C5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				86FA8DB46339DB1224F8F7E3 /* VelvetyHarmonyFlow */,
+				89ACD4A030C718B2004ED7F4 /* NotificationService */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		89ACD49F30C718B2004ED7F4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CD7DCD14E6C0C693E4A91C79 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -269,6 +366,13 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		89ACD49D30C718B2004ED7F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F13E8F62DFF3403AE4BAD0CB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -281,6 +385,7 @@
 				F27353D9774AAD588658266E /* Theme.swift in Sources */,
 				F3C78E87CE333C9C5177D769 /* ArchiveStage.swift in Sources */,
 				E02FDC61F09C2FEF7A251F6B /* CaptionStage.swift in Sources */,
+				89ACD49C30C71783004ED7F4 /* PushManager.swift in Sources */,
 				5B359043021AFC7C8D59BAE0 /* ContentView.swift in Sources */,
 				5A54BC654BD0331B6920EF21 /* GalleryStage.swift in Sources */,
 				1A9F3C84D2E54B7A91C06E38 /* PulseStage.swift in Sources */,
@@ -289,6 +394,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		89ACD4A730C718B2004ED7F4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89ACD4A030C718B2004ED7F4 /* NotificationService */;
+			targetProxy = 89ACD4A630C718B2004ED7F4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1FDC603E71331186C68618F8 /* Release */ = {
@@ -351,11 +464,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = VelvetyHarmonyFlow/VelvetyHarmonyFlow.entitlements;
+				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VelvetyHarmonyFlow/App/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Quiet Ledger";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Snap a page from your paper journal, and we'll turn its text into a new Win or Intention";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us see which parts of your daily ritual work well and which need care";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
@@ -364,9 +481,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.msw.s1lk3nstr5m;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -430,17 +549,107 @@
 			};
 			name = Debug;
 		};
+		89ACD4AB30C718B2004ED7F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.1;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.msw.s1lk3nstr5m.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		89ACD4AC30C718B2004ED7F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.1;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.msw.s1lk3nstr5m.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 		BB319B66988914F046E3E036 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 1E18C18DBF916B2FE8720DCE /* Pods-VelvetyHarmonyFlow.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = VelvetyHarmonyFlow/VelvetyHarmonyFlow.entitlements;
+				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VelvetyHarmonyFlow/App/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Quiet Ledger";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Snap a page from your paper journal, and we'll turn its text into a new Win or Intention";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us see which parts of your daily ritual work well and which need care";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
@@ -449,9 +658,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.msw.s1lk3nstr5m;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -465,6 +676,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		89ACD4AA30C718B2004ED7F4 /* Build configuration list for PBXNativeTarget "NotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89ACD4AB30C718B2004ED7F4 /* Debug */,
+				89ACD4AC30C718B2004ED7F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		DCCD69EAA22A5301ED15859A /* Build configuration list for PBXNativeTarget "VelvetyHarmonyFlow" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -484,6 +704,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		891761C030B8BF620088DB2A /* XCRemoteSwiftPackageReference "ios_sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adjust/ios_sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		891761C130B8BF620088DB2A /* AdjustSdk */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 891761C030B8BF620088DB2A /* XCRemoteSwiftPackageReference "ios_sdk" */;
+			productName = AdjustSdk;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AEEEA30573BA0324D18AA011 /* Project object */;
 }
