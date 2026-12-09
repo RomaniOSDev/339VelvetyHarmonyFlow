@@ -11,6 +11,7 @@
 		06A9E358B1449EE64E9A0B46 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDC282FE339A390A62A741A /* AppDelegate.swift */; };
 		1A9F3C84D2E54B7A91C06E38 /* PulseStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8E41B27A93F4D6C8B2E1A70 /* PulseStage.swift */; };
 		219A49B7BAE1CB33C1704E5E /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB4290CFC72E4216F611E37B /* Store.swift */; };
+		308A9B2F30C9287400ABA842 /* File.txt in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B2E30C9287400ABA842 /* File.txt */; };
 		5A54BC654BD0331B6920EF21 /* GalleryStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4321EA40CDFA2214A73691 /* GalleryStage.swift */; };
 		5B359043021AFC7C8D59BAE0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953EBA90C1F745F868C53B19 /* ContentView.swift */; };
 		7A1A98396545CEF210817103 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B5E256592CA762C8D5BC1A0D /* Main.storyboard */; };
@@ -56,6 +57,7 @@
 		10C7AD6FD36E6D4549D32F2C /* Pods-VelvetyHarmonyFlow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VelvetyHarmonyFlow.release.xcconfig"; path = "Target Support Files/Pods-VelvetyHarmonyFlow/Pods-VelvetyHarmonyFlow.release.xcconfig"; sourceTree = "<group>"; };
 		1E18C18DBF916B2FE8720DCE /* Pods-VelvetyHarmonyFlow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VelvetyHarmonyFlow.debug.xcconfig"; path = "Target Support Files/Pods-VelvetyHarmonyFlow/Pods-VelvetyHarmonyFlow.debug.xcconfig"; sourceTree = "<group>"; };
 		2118E1F93B5FCD22EFB3F6E2 /* CaptionStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionStage.swift; sourceTree = "<group>"; };
+		308A9B2E30C9287400ABA842 /* File.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = File.txt; sourceTree = "<group>"; };
 		5369B3BB45C69566B6D6C1CE /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
 		5511BA5300556B11F5B1A05B /* VelvetyHarmonyFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VelvetyHarmonyFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E7D1CD41D876210B76E9CFE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -136,6 +138,7 @@
 		641DB78C0718B26019B908BB = {
 			isa = PBXGroup;
 			children = (
+				308A9B2E30C9287400ABA842 /* File.txt */,
 				864548FB148341814F49DA7B /* VelvetyHarmonyFlow */,
 				89ACD4A230C718B2004ED7F4 /* NotificationService */,
 				9D226D8648A257DA2A6063C5 /* Products */,
@@ -324,6 +327,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				308A9B2F30C9287400ABA842 /* File.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
