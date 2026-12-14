@@ -16,6 +16,17 @@ enum HomeLane: String, CaseIterable, Identifiable {
     }
 }
 
+struct SplashScreen: View {
+    var body: some View {
+        ZStack {
+            Color.black.ignoresSafeArea()
+            ProgressView()
+                .controlSize(.large)
+                .tint(.pink)
+        }
+    }
+}
+
 struct ContentView: View {
     @StateObject private var store = Store()
     @State private var selectedLane: HomeLane = .today
@@ -23,55 +34,57 @@ struct ContentView: View {
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
-        VStack(spacing: 0) {
-            Group {
-                switch selectedLane {
-                case .today:
-                    TodayStage()
-                case .ledger:
-                    LedgerStage()
-                case .review:
-                    ReviewStage()
+        ZStaсk {
+            VStack(spacing: 0) {
+                Group {
+                    switch selectedLane {
+                    case .today:
+                        TodayStage()
+                    case .ledger:
+                        LedgerStage()
+                    case .review:
+                        ReviewStage()
+                    }
                 }
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(Color.clear)
-
-            if let undoTitle = store.undoTitle {
-                UndoBanner(title: undoTitle) {
-                    store.undoLast()
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color.clear)
+                
+                if let undoTitle = store.undoTitle {
+                    UndoBanner(title: undoTitle) {
+                        store.undoLast()
+                    }
                 }
+                
+                LaneTabBar(selectedLane: $selectedLane, onSettings: { showSettings = true })
             }
-
-            LaneTabBar(selectedLane: $selectedLane, onSettings: { showSettings = true })
-        }
-        .appCanvas()
-        .environmentObject(store)
-        .sheet(isPresented: $showSettings) {
-            SettingsView()
-                .environmentObject(store)
-        }
-        .overlay {
-            if !store.tutorialCompleted {
-                WelcomeOverlay()
+            .appCanvas()
+            .environmentObject(store)
+            .sheet(isPresented: $showSettings) {
+                SettingsView()
                     .environmentObject(store)
             }
-        }
-        .onReceive(NotificationCenter.default.publisher(for: Notification.Name("dataReset"))) { _ in
-            selectedLane = .today
-            showSettings = false
-        }
-        .onReceive(NotificationCenter.default.publisher(for: Notification.Name("openNote"))) { _ in
-            selectedLane = .ledger
-            showSettings = false
-        }
-        .onReceive(NotificationCenter.default.publisher(for: Notification.Name("goToday"))) { _ in
-            selectedLane = .today
-            showSettings = false
-        }
-        .onChange(of: scenePhase) { phase in
-            if phase == .active {
-                store.refreshEveningPrompts()
+            .overlay {
+                if !store.tutorialCompleted {
+                    WelcomeOverlay()
+                        .environmentObject(store)
+                }
+            }
+            .onReceive(NotificationCenter.default.publisher(for: Notification.Name("dataReset"))) { _ in
+                selectedLane = .today
+                showSettings = false
+            }
+            .onReceive(NotificationCenter.default.publisher(for: Notification.Name("openNote"))) { _ in
+                selectedLane = .ledger
+                showSettings = false
+            }
+            .onReceive(NotificationCenter.default.publisher(for: Notification.Name("goToday"))) { _ in
+                selectedLane = .today
+                showSettings = false
+            }
+            .onChange(of: scenePhase) { phase in
+                if phase == .active {
+                    store.refreshEveningPrompts()
+                }
             }
         }
     }
