@@ -470,7 +470,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VelvetyHarmonyFlow/App/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Quiet Ledger";
+				INFOPLIST_KEY_CFBundleDisplayName = "Fuzzance Plush Flow";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Snap a page from your paper journal, and we'll turn its text into a new Win or Intention";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us see which parts of your daily ritual work well and which need care";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -647,7 +647,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VelvetyHarmonyFlow/App/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Quiet Ledger";
+				INFOPLIST_KEY_CFBundleDisplayName = "Fuzzance Plush Flow";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Snap a page from your paper journal, and we'll turn its text into a new Win or Intention";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us see which parts of your daily ritual work well and which need care";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
